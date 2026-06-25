@@ -182,9 +182,8 @@ classDiagram
     class EmotionObject {
         +String emotion
         +String description
-        +String color
         +Array onomatopoeia
-        +constructor(emotion, description, color, onomatopoeia)
+        +constructor(emotion, description, onomatopoeia)
         +getOnomatopoeiaWords() String
         +getHtmlContainerString(index) String
         +getDetailSectionString(index) String
@@ -434,9 +433,8 @@ classDiagram
     class EmotionObject {
         +String emotion
         +String description
-        +String color
         +Array onomatopoeia
-        +constructor(emotion, description, color, onomatopoeia)
+        +constructor(emotion, description, onomatopoeia)
         +getOnomatopoeiaWords() String
         +getHtmlContainerString(index) String
         +getDetailSectionString(index) String
@@ -659,9 +657,8 @@ classDiagram
     class EmotionObject {
         +String emotion
         +String description
-        +String color
         +Array onomatopoeia
-        +constructor(emotion, description, color, onomatopoeia)
+        +constructor(emotion, description, onomatopoeia)
         +getOnomatopoeiaWords() String
         +getHtmlContainerString() String
     }

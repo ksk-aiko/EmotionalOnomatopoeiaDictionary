@@ -8,10 +8,9 @@ import { onomatopoeiaWords, expression } from "./data.js";
  * @class EmotionObject
  */
 class EmotionObject {
-  constructor(emotion, description, color, onomatopoeia) {
+  constructor(emotion, description, onomatopoeia) {
     this.emotion = emotion;
     this.description = description;
-    this.color = color;
     this.onomatopoeia = onomatopoeia;
   }
 
