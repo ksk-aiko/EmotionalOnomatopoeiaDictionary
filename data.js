@@ -1,4 +1,5 @@
 import Word from "./Word.js";
+import EmotionObject from "./EmotionObject.js";
 
 /**
  * Dictionary of onomatopoeia words with their definitions and associated images.
@@ -148,4 +149,46 @@ const expression = {
   disgusted: "x1F612",
 };
 
-export { onomatopoeiaWords, expression };
+/**
+ * List of emotions displayed in the dictionary, each linked to its
+ * related onomatopoeia words defined in onomatopoeiaWords above.
+ */
+const emotions = [
+  new EmotionObject(
+    "angry",
+    "feeling or showing strong annoyance, displeasure, or hostility; full of anger.",
+    ["bark", "grunt", "roar", "whack", "smack", "hiss"]
+  ),
+  new EmotionObject(
+    "happy",
+    "feeling or showing pleasure or contentment.",
+    ["bling", "chatter", "chant", "giggle"]
+  ),
+  new EmotionObject(
+    "bad",
+    "not such as to be hoped for or desired; unpleasant or unwelcome.",
+    ["ahem", "clatter", "clunk"]
+  ),
+  new EmotionObject("sad", "feeling or showing sorrow; unhappy.", [
+    "bawl",
+    "whine",
+    "waah",
+  ]),
+  new EmotionObject(
+    "surprised",
+    "to feel mild astonishment or shock.",
+    ["boom", "honk", "zing"]
+  ),
+  new EmotionObject(
+    "fearful",
+    "feeling afraid; showing fear or anxiety.",
+    ["buzz", "caw", "crawl"]
+  ),
+  new EmotionObject(
+    "disgusted",
+    "feeling or showing strong annoyance, displeasure, or hostility; full of anger.",
+    ["flick", "gargle", "oink"]
+  ),
+];
+
+export { onomatopoeiaWords, expression, emotions };
